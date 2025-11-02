@@ -1,4 +1,4 @@
-# 🔒 Incident Response Case Study: LLMNR/NBT-NS Poisoning and Credential Theft
+# 🔒 CyberDefenders: LLMNR/NBT-NS Poisoning and Credential Theft
 
 ## 🚀 Project Overview
 
